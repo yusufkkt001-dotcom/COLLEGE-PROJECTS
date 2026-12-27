@@ -1,0 +1,85 @@
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            box-shadow: 0px 2px 5px gray;
+        }
+
+        /* Tablet */
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Responsive Product Grid</h2>
+
+    <div class="container">
+
+        <div class="product">
+            <img src="product1.jpg" width="80">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <b>₹499</b>
+        </div>
+
+        <div class="product">
+            <img src="product2.jpg" width="80">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <b>₹799</b>
+        </div>
+
+        <div class="product">
+            <img src="product3.jpg" width="80">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>₹1,299</b>
+        </div>
+
+        <div class="product">
+            <img src="product4.jpg" width="80">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <b>₹999</b>
+        </div>
+
+    </div>
+
+</body>
+</html>

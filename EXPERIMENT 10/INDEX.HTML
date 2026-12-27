@@ -1,0 +1,105 @@
+<html>
+<head>
+    <title>ShopEase</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Buttons */
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .buttons a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Main Content */
+        h2 {
+            margin: 5px;
+        }
+
+        p {
+            margin: 5px;
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .menu {
+                flex-direction: column;
+                text-align: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="buttons">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
+    </div>
+
+    <h2>Welcome to ShopEase!</h2>
+
+    <p>Your one-stop destination for all shopping needs.</p>
+
+</body>
+</html>

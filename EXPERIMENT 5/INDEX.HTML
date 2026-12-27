@@ -1,80 +1,100 @@
-```html
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Registration Form</title>
+    <title>Hotel Room Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h2 align="center">Student Registration Form</h2>
+    <div class="container">
 
-    <hr>
+        <h2>Hotel Room Booking</h2>
 
-    <form action="submit.html" method="post">
+        <form>
 
-        <!-- Full Name -->
-        <p>
             <label>Full Name:</label>
-            <input type="text" name="fullname" placeholder="Enter your full name" required>
-        </p>
+            <input type="text" placeholder="Enter your name" required>
 
-        <!-- Email -->
-        <p>
             <label>Email:</label>
-            <input type="email" name="email" placeholder="Enter valid email address" required>
-        </p>
+            <input type="email" placeholder="Enter your email" required>
 
-        <!-- Password -->
-        <p>
-            <label>Password:</label>
-            <input type="password" name="password" placeholder="Enter password" required>
-        </p>
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number" required>
 
-        <!-- Gender -->
-        <p>
-            <label>Gender:</label>
-            <input type="radio" name="gender" value="Male"> Male
-            <input type="radio" name="gender" value="Female"> Female
-            <input type="radio" name="gender" value="Other"> Other
-        </p>
+            <label>Check-in Date:</label>
+            <input type="date" required>
 
-        <!-- Course -->
-        <p>
-            <label>Course:</label>
-            <select name="course" required>
-                <option value="">-- Select Course --</option>
-                <option value="CSE">Computer Science</option>
-                <option value="ECE">Electronics</option>
-                <option value="ME">Mechanical</option>
-                <option value="Civil">Civil</option>
+            <label>Check-out Date:</label>
+            <input type="date" required>
+
+            <label>Room Type:</label>
+            <select required>
+                <option value="">Select Room</option>
+                <option>Single Room</option>
+                <option>Double Room</option>
+                <option>Deluxe Room</option>
+                <option>Suite Room</option>
             </select>
-        </p>
 
-        <!-- Contact Number -->
-        <p>
-            <label>Contact No:</label>
-            <input type="tel" name="contact" placeholder="Enter phone number" required>
-        </p>
+            <label>Number of Guests:</label>
+            <input type="number" min="1" max="10" required>
 
-        <!-- Address -->
-        <p>
-            <label>Address:</label>
-            <br>
-            <textarea name="address" rows="4" cols="40" placeholder="Enter your address" required></textarea>
-        </p>
+            <label>Special Requests:</label>
+            <textarea rows="4" placeholder="Any special requirements"></textarea>
 
-        <!-- Submit and Reset -->
-        <p>
-            <input type="submit" value="Register">
-            <input type="reset" value="Clear">
-        </p>
+            <button type="submit">Book Now</button>
 
-    </form>
+        </form>
 
-    <hr>
-
-    <p align="center">&copy; 2025 Student Registration Portal</p>
+    </div>
 
 </body>
 </html>
-```
